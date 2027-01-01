@@ -1,65 +1,59 @@
 # 👋 Hi, I'm Suraj Junare
 
-### Aspiring Software Engineer | B.E. Information Technology '27
+### Aspiring Software Engineer | B.E. Information Technology Student
 
-I'm an Information Technology student passionate about software development, problem-solving and building practical applications. I enjoy learning new technologies and turning ideas into functional projects.
+I'm a final-year Information Technology student at **D. Y. Patil College of Engineering, Akurdi**, graduating in 2027.
 
-- 🎓 Pursuing B.E. in Information Technology at **D. Y. Patil College of Engineering, Akurdi**.
-- 💻 Interested in **Java, Data Structures & Algorithms, OOP and Full-Stack Development**.
-- 🚀 Building full-stack applications using the **MERN stack**.
-- 🌱 Continuously learning, improving my coding skills and exploring new technologies.
+- Interested in Software Development and Problem Solving.
+- Learning Java, Data Structures & Algorithms and Full-Stack Development.
+- Building practical applications using the MERN stack.
+- Continuously improving my programming and development skills.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Languages**  
-Java · JavaScript · C · C++
+**Languages:** Java, JavaScript, C, C++
 
-**Frontend Development**  
-HTML5 · CSS3 · React.js · Bootstrap · Tailwind CSS
+**Frontend:** HTML5, CSS3, React.js, Bootstrap, Tailwind CSS
 
-**Backend Development**  
-Node.js · Express.js · REST APIs · Socket.IO
+**Backend:** Node.js, Express.js, REST APIs, Socket.IO
 
-**Databases**  
-MongoDB · MySQL · SQL · Mongoose
+**Databases:** MongoDB, MySQL, SQL
 
-**Tools & Platforms**  
-Git · GitHub · Postman · VS Code · Vite · Cloudinary
+**Tools:** Git, GitHub, Postman, VS Code, Cloudinary
 
-**Core Concepts**  
-Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · MVC Architecture
+**Core Concepts:** DSA, OOP, DBMS, MVC Architecture
 
 ---
 
 ## 🚀 Featured Projects
 
-### 💬 [Chatly – Real-Time Messaging Application](https://github.com/surajj0021/Chatly)
+### 1. Chatly – Real-Time Messaging Application
 
-A full-stack real-time messaging application built using the MERN stack.
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Socket.IO
 
-- ⚡ Real-time messaging and online/offline status using Socket.IO.
-- 🔐 JWT-based authentication and authorization.
-- 🖼️ Image sharing and profile image management using Cloudinary.
-- ⚙️ REST API development with Node.js and Express.js.
+- Developed a full-stack real-time messaging application.
+- Implemented user authentication using JWT and HTTP-only cookies.
+- Added real-time messaging and online/offline status.
+- Integrated image sharing and profile image uploads using Cloudinary.
 
-**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Socket.IO · JWT · Cloudinary
+[View Repository](https://github.com/surajj0021/Chatly) | [Live Demo](https://chatly-rho-mocha.vercel.app)
 
-### 🏡 [WanderLust – Travel Listing Application](https://github.com/surajj0021/WanderLust-website)
+### 2. WanderLust – Travel Listing Application
 
-A full-stack application for exploring and managing accommodation listings.
+**Tech Stack:** Node.js, Express.js, MongoDB, EJS, Bootstrap
 
-- 🏠 Create, view, update and delete accommodation listings.
-- 🔑 User authentication and authorization using Passport.js.
-- ☁️ Image uploads and storage using Cloudinary.
-- 🛠️ Server-side validation and middleware.
+- Developed a full-stack accommodation listing platform.
+- Implemented CRUD operations for listings and reviews.
+- Added authentication and authorization using Passport.js.
+- Integrated Cloudinary image uploads and Mapbox maps.
 
-**Tech Stack:** Node.js · Express.js · MongoDB · Mongoose · EJS · Bootstrap · Passport.js
+[View Repository](https://github.com/surajj0021/WanderLust-website)
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=surajj0021&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -67,12 +61,18 @@ A full-stack application for exploring and managing accommodation listings.
 
 ---
 
-## 🤝 Let's Connect
+## 📈 GitHub Contribution Activity
 
-- 💼 **LinkedIn:** [Suraj Junare](https://www.linkedin.com/in/suraj-junare-27867332b/)
-- 💻 **GitHub:** [@surajj0021](https://github.com/surajj0021)
-- 📧 **Email:** [surajjunare87@gmail.com](mailto:surajjunare87@gmail.com)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=surajj0021&theme=tokyo-night&hide_border=true)](https://github.com/surajj0021)
 
 ---
 
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
+## 🤝 Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/suraj-junare-27867332b
+- **GitHub:** https://github.com/surajj0021
+- **Email:** surajjunare87@gmail.com
+
+---
+
+*Always learning, building and improving.*
