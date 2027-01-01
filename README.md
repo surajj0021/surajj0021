@@ -53,20 +53,6 @@ I'm a final-year Information Technology student at **D. Y. Patil College of Engi
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=surajj0021&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=surajj0021&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 GitHub Contribution Activity
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=surajj0021&theme=tokyo-night&hide_border=true)](https://github.com/surajj0021)
-
----
-
 ## 🤝 Connect With Me
 
 - **LinkedIn:** https://www.linkedin.com/in/suraj-junare-27867332b
